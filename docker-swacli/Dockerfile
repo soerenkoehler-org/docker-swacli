@@ -1,4 +1,4 @@
-FROM nexus.enbw.com/node:26-bookworm-slim
+FROM node:26-bookworm-slim
 
 RUN <<EOT
     apt-get update
