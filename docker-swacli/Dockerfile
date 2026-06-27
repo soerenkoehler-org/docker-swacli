@@ -11,7 +11,7 @@ RUN <<EOT
     npm install -g @azure/static-web-apps-cli
 
     mkdir /tmp/empty-context
-    swa deploy /tmp/empty-context --dry-run
+    swa deploy /tmp/empty-context --dry-run 2>/dev/null
     rm -rf /tmp/empty-context
 EOT
 
